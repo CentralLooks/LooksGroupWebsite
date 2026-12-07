@@ -70,7 +70,7 @@
   .stack__card h3 { font-size:clamp(22px,2.1vw,30px); font-weight:400; letter-spacing:-.01em; }
   .stack__card p { font-size:17px; color:var(--muted); line-height:1.6; max-width:52ch; }
   .stack.is-static .stack__stage { position:static; display:grid; gap:14px; height:auto !important; }
-  .stack.is-static .stack__card { position:relative; transform:none !important; }
+  .stack.is-static .stack__card { position:relative; transform:none !important; height:auto !important; opacity:1 !important; }
   .acc { display:grid; gap:14px; margin-top:72px; }
   .acc__card { background:#fff; border:1px solid #ececec; border-radius:26px; box-shadow:0 8px 30px rgba(0,0,0,.04); opacity:0; transform:translateY(28px); transition:opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1), box-shadow .4s; transition-delay:calc(var(--i) * .25s); }
   .acc.is-in .acc__card { opacity:1; transform:none; }
@@ -163,7 +163,21 @@
   .ft__col span { color:#444; }
   .ft__bottom { margin-top:40px; padding-top:26px; border-top:1px solid #e2e2e2; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:15px; color:var(--muted); }
   .ft__bottom nav a { margin-right:28px; }
+  .ft__bottom nav { display:flex; align-items:center; flex-wrap:wrap; gap:10px 28px; }
+  .ft__bottom nav a { margin-right:0; }
+  .ft__li { display:inline-flex; align-items:center; gap:10px; background:#111; color:#fff !important; border-radius:999px; padding:9px 18px 9px 12px; transition:background .2s; }
+  .ft__li:hover { background:#333; }
+  .ft__li svg { width:16px; height:16px; fill:#fff; }
   .ft__giant { font-size:clamp(120px,24vw,360px); font-weight:400; letter-spacing:.06em; line-height:.8; text-align:center; margin-top:60px; background:linear-gradient(180deg,#e6e6e6 0%,#fff 85%); -webkit-background-clip:text; background-clip:text; color:transparent; user-select:none; }
+
+
+  .cookie { position:fixed; left:50%; bottom:20px; transform:translate(-50%,140%); z-index:50; width:min(560px,calc(100% - 28px)); display:flex; align-items:center; gap:18px; background:#111; color:#fff; border-radius:20px; padding:16px 16px 16px 22px; box-shadow:0 16px 50px rgba(0,0,0,.25); opacity:0; transition:transform .7s cubic-bezier(.2,.7,.2,1), opacity .7s; font-size:14.5px; line-height:1.45; }
+  .cookie.show { transform:translate(-50%,0); opacity:1; }
+  .cookie p { flex:1; color:rgba(255,255,255,.85); }
+  .cookie p b { color:#fff; font-weight:500; }
+  .cookie a { text-decoration:underline; text-underline-offset:3px; color:#fff; }
+  .cookie button { flex:none; background:#fff; color:#111; border:0; border-radius:999px; padding:11px 20px; font:inherit; font-weight:500; cursor:pointer; }
+  .cookie button:hover { background:#e9e9e9; }
 
   @media (max-width:980px) {
     .ft__cols { grid-template-columns:1fr 1fr; }
@@ -195,7 +209,7 @@
     .loc img { width:50%; }
     .loc__sub { font-size:13px; max-width:16ch; }
     .cards, .steps { grid-template-columns:1fr; }
-    .stack__card { position:absolute; left:0; right:0; top:0; display:grid; grid-template-columns:90px 1fr 1.25fr; gap:32px; align-items:baseline; background:#fff; border:1px solid #ebebeb; border-radius:26px; padding:38px 44px; box-shadow:0 10px 40px rgba(0,0,0,.06); transform-origin:50% 0; will-change:transform; }
+    .stack__card { grid-template-columns:1fr; gap:8px; padding:26px 24px; }
     .acc__head { grid-template-columns:44px 1fr 38px; gap:12px; padding:22px 20px; }
     .acc__icon { width:38px; height:38px; }
     .acc__body p { padding:0 20px 26px 76px; font-size:16px; }
@@ -220,7 +234,7 @@
 
   <header class="header">
     <a href="#" class="logo" aria-label="LOOKS Group"><b>LOOKS</b><span>GROUP</span></a>
-    <a href="#contact" class="pill">Confidential inquiry</a>
+    <a href="#contact" class="pill">Partner with us</a>
   </header>
 
   <main class="page">
@@ -230,7 +244,7 @@
       <div class="hero__text">
         <p class="eyebrow">For aesthetic practice owners</p>
         <h1><span>Great clinics.</span><br><span>Greater together.</span></h1>
-        <p class="lead">Realize the value you have built, keep doing the work you love, and let your clinic grow into a brand patients seek out.</p>
+        <p class="lead">Join a group of South Florida's best aesthetic clinics. Grow under a brand patients seek out, with the platform and capital to get there, on your terms.</p>
         <a href="#contact" class="pill">Start a confidential conversation</a>
       </div>
       <div class="loc">
@@ -246,15 +260,15 @@
     <section id="approach">
       <div class="head">
         <div><p class="label">Our approach</p>
-        <h2>Everything you built, finally rewarded.</h2></div>
-        <p class="text">You spent years building a practice patients trust. We help you realize its value without losing what makes it yours. Your team, your patients and your standards stay. Marketing, administration and growth become our job.</p>
+        <h2>Your practice. Our platform. Your terms.</h2></div>
+        <p class="text">Every practice is different, so every partnership is too. Whether you want to grow faster, share the load or plan your next chapter, LOOKS Group brings the brand, the platform and the capital. Your team, your patients and your standards stay at the heart of it.</p>
       </div>
       <div class="stack" id="stack">
         <div class="stack__stage">
-          <article class="stack__card"><span class="stack__num">01</span><h3>Realize the value you built</h3><p>Turn years of hard work into liquidity, on terms that respect what your practice means to you.</p></article>
-          <article class="stack__card"><span class="stack__num">02</span><h3>Keep what you love</h3><p>Stay on as clinical leader, keep a stake in the future, or step back on your own timeline. You decide.</p></article>
+          <article class="stack__card"><span class="stack__num">01</span><h3>Grow with LOOKS</h3><p>Keep ownership and tap into our brand, marketing and patient platform to fill your calendar.</p></article>
+          <article class="stack__card"><span class="stack__num">02</span><h3>Partner with LOOKS</h3><p>We invest alongside you. You stay in charge clinically and share in the growth we create together.</p></article>
           <article class="stack__card"><span class="stack__num">03</span><h3>Leave the admin behind</h3><p>Marketing, booking, reporting and compliance support, handled by LOOKS. Fewer late nights, more time with patients.</p></article>
-          <article class="stack__card"><span class="stack__num">04</span><h3>Grow beyond one clinic</h3><p>A recognized brand, a modern platform and the capital to add injectors, open rooms and reach new patients.</p></article>
+          <article class="stack__card"><span class="stack__num">04</span><h3>Plan your next chapter</h3><p>When the time is right, a full sale or a structured succession, on terms that respect everything you built.</p></article>
         </div>
       </div>
     </section>
@@ -264,14 +278,14 @@
       <div class="crit">
         <div class="crit__img" aria-hidden="true"><img src="images/tf-w1.png" alt=""></div>
         <div class="crit__body">
-          <p class="label">What we look for</p>
+          <p class="label">Who we work with</p>
           <h2>Built for practices like yours.</h2>
           <ul class="list">
             <li><span>Location</span><span>Miami-Dade, Broward, Palm Beach</span></li>
             <li><span>Focus</span><span>Injectables-led aesthetics</span></li>
             <li><span>Track record</span><span>3+ years, strong reviews</span></li>
             <li><span>Team</span><span>Experienced injectors</span></li>
-            <li><span>Size</span><span>Typically $1M–$5M revenue</span></li>
+            <li><span>Mindset</span><span>Owners who put patients first</span></li>
           </ul>
         </div>
       </div>
@@ -283,7 +297,7 @@
       <div class="steps">
         <div class="step"><i>01</i><h3>A private conversation</h3><p>15 minutes, no obligation. Tell us about your practice and what you want next.</p></div>
         <div class="step"><i>02</i><h3>A confidential review</h3><p>Under NDA, we look at the numbers together. Nothing leaves the room.</p></div>
-        <div class="step"><i>03</i><h3>A proposal built around you</h3><p>Full sale, partnership or succession, shaped around your goals.</p></div>
+        <div class="step"><i>03</i><h3>A proposal built around you</h3><p>Growth partnership, investment or succession, shaped around your goals.</p></div>
         <div class="step"><i>04</i><h3>A seamless transition</h3><p>Your team and patients experience continuity. You experience relief.</p></div>
       </div>
     </section>
@@ -303,13 +317,13 @@
       <a class="ft__btn" href="mailto:clinics@looks.group?subject=Confidential%20inquiry%20%E2%80%93%20LOOKS%20Group">Start a confidential conversation <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <div class="ft__panel">
         <div class="ft__cols">
-          <nav class="ft__col"><p class="ft__h">Explore</p><a href="#approach">Our approach</a><a href="#criteria">What we look for</a><a href="#process">How it works</a></nav>
+          <nav class="ft__col"><p class="ft__h">Explore</p><a href="#approach">Our approach</a><a href="#criteria">Who we work with</a><a href="#process">How it works</a></nav>
           <div class="ft__col"><p class="ft__h">Contact</p><a href="mailto:contact@looks.group">contact@looks.group</a><a href="mailto:investors@looks.group">investors@looks.group</a><a href="mailto:clinics@looks.group">clinics@looks.group</a></div>
           <div class="ft__col"><p class="ft__h">Markets</p><span>Miami-Dade</span><span>Broward</span><span>Palm Beach</span></div>
         </div>
         <div class="ft__bottom">
-          <nav><a href="#">Imprint</a><a href="#">Privacy</a></nav>
-          <span>© 2026 LOOKS Group · Miami, Florida</span>
+          <nav><a class="ft__li" href="https://www.linkedin.com/in/pehlivan-ahmet" target="_blank" rel="noopener" aria-label="Ahmet Pehlivan on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg><span>LinkedIn</span></a><a href="privacy.html">Privacy</a></nav>
+          <span>© 2026 LOOKS Group · Miami · Frankfurt</span>
         </div>
       </div>
     </div>
@@ -354,6 +368,22 @@
   window.addEventListener('resize',layout);
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(layout);
   layout();
+})();
+</script>
+<div class="cookie" id="cookie" role="region" aria-label="Cookie notice">
+  <p><b>No cookies here.</b> This website uses no cookies, no tracking and no analytics. <a href="privacy.html">Privacy</a></p>
+  <button type="button" id="cookieOk">Got it</button>
+</div>
+<script>
+(function(){
+  var c=document.getElementById('cookie'), k='looks_notice_seen';
+  var seen=false; try{ seen=localStorage.getItem(k)==='1'; }catch(e){}
+  if(seen){ c.remove(); return; }
+  setTimeout(function(){ c.classList.add('show'); },900);
+  document.getElementById('cookieOk').addEventListener('click',function(){
+    try{ localStorage.setItem(k,'1'); }catch(e){}
+    c.classList.remove('show'); setTimeout(function(){ c.remove(); },700);
+  });
 })();
 </script>
 </body>
