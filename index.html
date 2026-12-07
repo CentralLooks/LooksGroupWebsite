@@ -106,6 +106,14 @@
   .tcard h3 { margin-top:64px; }
 
 
+  .founder { display:grid; grid-template-columns:420px 1fr; gap:64px; align-items:center; }
+  .founder__img { border-radius:28px; overflow:hidden; aspect-ratio:1/1; background:#f2f2f2; }
+  .founder__img img { width:100%; height:100%; object-fit:cover; display:block; }
+  .founder__role { color:var(--muted); font-size:16px; margin-top:10px; }
+  .founder .text { margin-top:22px; max-width:56ch; }
+  .founder .text + .text { margin-top:14px; }
+  .founder__links { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; align-items:center; }
+  .founder__links .ft__li { padding:14px 22px 14px 18px; font-size:15px; font-weight:500; }
   .crit { display:grid; grid-template-columns:1fr 1.15fr; gap:40px; align-items:end; background:#fff; border:1px solid #ececec; border-radius:32px; box-shadow:0 10px 40px rgba(0,0,0,.06); overflow:hidden; }
   .crit__img { align-self:end; padding-left:24px; }
   .crit__img img { width:100%; max-width:520px; -webkit-mask-image:linear-gradient(180deg,#000 75%,transparent 100%); mask-image:linear-gradient(180deg,#000 75%,transparent 100%); }
@@ -185,6 +193,8 @@
     .cards, .steps { grid-template-columns:1fr 1fr; }
     .split, .head { grid-template-columns:1fr; gap:32px; }
     .cards { grid-template-columns:1fr 1fr; }
+    .founder { grid-template-columns:1fr; gap:36px; }
+    .founder__img { max-width:420px; }
     .prose__row { grid-template-columns:60px 1fr; }
     .prose__row p { grid-column:2; }
     .crit { grid-template-columns:1fr; }
@@ -244,7 +254,7 @@
       <div class="hero__text">
         <p class="eyebrow">For aesthetic practice owners</p>
         <h1><span>Great clinics.</span><br><span>Greater together.</span></h1>
-        <p class="lead">Join a group of South Florida's best aesthetic clinics. Grow under a brand patients seek out, with the platform and capital to get there, on your terms.</p>
+        <p class="lead">We're building a group of South Florida's best aesthetic clinics. Grow with us under a brand patients seek out, with the platform and capital to get there, on your terms.</p>
         <a href="#contact" class="pill">Start a confidential conversation</a>
       </div>
       <div class="loc">
@@ -299,6 +309,23 @@
         <div class="step"><i>02</i><h3>A confidential review</h3><p>Under NDA, we look at the numbers together. Nothing leaves the room.</p></div>
         <div class="step"><i>03</i><h3>A proposal built around you</h3><p>Growth partnership, investment or succession, shaped around your goals.</p></div>
         <div class="step"><i>04</i><h3>A seamless transition</h3><p>Your team and patients experience continuity. You experience relief.</p></div>
+      </div>
+    </section>
+
+    <section id="founder">
+      <div class="founder">
+        <div class="founder__img"><img src="images/founder.jpg" alt="Ahmet Pehlivan, Founder and CEO of LOOKS Group"></div>
+        <div class="founder__body">
+          <p class="label">Founder</p>
+          <h2>Ahmet Pehlivan</h2>
+          <p class="founder__role">Founder &amp; CEO · Frankfurt · Miami</p>
+          <p class="text">I started LOOKS Group with one belief: the best aesthetic practices deserve a partner who strengthens what they have built, not one who replaces it. Our focus is Full Face Sculpting, delivered under one brand and one standard of care.</p>
+          <p class="text">I personally lead every first conversation with a practice owner. If you are curious what a partnership could look like for you, I would love to hear from you.</p>
+          <div class="founder__links">
+            <a class="pill" href="mailto:pehlivan@looks.group">pehlivan@looks.group</a>
+            <a class="ft__li" href="https://www.linkedin.com/in/pehlivan-ahmet" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg><span>LinkedIn</span></a>
+          </div>
+        </div>
       </div>
     </section>
 
