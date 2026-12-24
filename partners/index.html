@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" translate="no" class="notranslate">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LOOKS Group – The aesthetic medicine platform for South Florida</title>
+<meta name="description" content="LOOKS Group is a Miami-based aesthetic medicine platform partnering with established, physician-led practices across Miami-Dade, Broward and Palm Beach.">
+<meta name="google" content="notranslate">
+<meta name="theme-color" content="#0c0c0c">
+<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAIAAAAlC+aJAAAB/0lEQVR42u2ZvYrCQBDH9ws3EdHW1kYfILa2io2ND6APYGFnYaHP4Dv4IHZWYitBsFcQG03c2cwVC3J4H3Dx9JSbXxVCJsx/5z8bMssYQRAEQRAE8bLwdGFCCCHENw8AAC3ufSogpbTWtlqtbrdrrT0ejwDAOWeMIaLv+1prY0yv19vtdpxzRLyrAJUuTGtdKBQAoN1uu+wdm81mvV5ba9/ffGpms5kxJoqi0+lkjOl0Og9OIGUFOOdSSkT0PE8p5ayilMrn81JKpVQcx08tABGttYh4ZfEkSR7sH/HquxAJIAEkgASQABJAAkgACSABJIAEkIBb4Jyn/gtVzyDgltnRU1RAKeV5XroiiD93ju/78/k8DMNKpeKmri9jISklADQajSAIGGOe571SD1wMMxwOkyRJ3QniT1KXUgohAGA0GlWrVUT8qXNuqoDLwI0TrzpPCKGUUkp9tdsgopveMcYGg8F4PLbWps4+pQBEvJxfRFEEAG7MyBg7HA4A8P3pRi6Xq9Vq/X6/Xq+fz2chhNOTzkL8p2uPiKVSaTKZuDvNZlNKeXkgDMPVaiWEcLa+itVaF4vFcrmcyWQ+vjwIgsVi8Wns71fAGOOup9Pp+wOObDartf4qMI7j/X6/XC6jKPq4Y2632xs/auy/HPK5Jv71VC6NRBAEQRAEQfwX3gB9Xeb+CtQn4AAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEV0lEQVR42u3aPUsrSwCA4dmZNX4mRIQgiIWwRLGMcEAQESFYicZW0GivlfgH/ANaKYjoT7G3EDsLRQRBq1Q2ZufjFnNvrtdzriQadVffpzonH3uW7HtmZicRAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADwYwVJPjkp5Qcd2VrLtQe+3cgRBIFzbn9/P4oia20QBO0aMJRSFxcXW1tb/p+ggFeEST652dnZYrHY9sPmcrlGfxSQ1jjq9fofHzfGNHkEpdTvD8ZxzIVPfRw3Nzfd3d3W2sbK1DmXy+UKhYJzrpm55uHh4fHxsfFKY4xS6vb2lgufeuq/Ojs7lVJra2vOuTiO3au01s65SqWilMpkMs+P83E3QYwcn+f36cMY0/yc0ni9c4571+8Wh182Pt/2aPXOJQiCIAiklM/XnqxDv0kcLy7qG65rY6LhYreK2RfEAeIAcYA4QBwgDhAHiAPEAeIAiAPEAeIAcYA4QBwgDhAHiAPEARAHiAPEAeIAcYA4QBwgDhAHiAMgDhAHiAPEAeIAcYA4QBwgDhAHiAMgDhAHiAPEAeIAcYA4QBwgDhAHQBwgDhAHiAPEAeIAcYA4QBwgDkCIkI/g8ymlgiBo/NU5Z4whDoggCJKZAnF8fRnOuWq1OjIyYq0VQkgp7+/vDw4O+HDeF3IYCiFWV1edc3Ecu1dprZ1zCwsLfhhPSBlCiP7+/nq9/vxUr6+vG88ycvzcpYYxplwuh2H49PSklLLWSilrtRrTyk/nx4mVlZUgCMIwbMSRkIGNW9mv+6CltNZGUVQul51zUkr2OfBvHM65jY2NTCZjjEngCoM4vqwMY8zQ0ND6+rpzLrHzCHF82bCxs7PT19dnrU3FsEEcn3STorWenp6uVqvGmLQMG8TxSWNGNps9OjoSidzMIA7xVbte/ibl5OQkiiJ/40ocEFJKKaXWend3d2lpSWudoglFsAn2oTv9WmshxN7e3ubmptba7/0Tx09ffgohtNYDAwOHh4eVSiWlZTCttHMSCcPQ72cYYxYXF8/OzlJdBiPHu75f9etNIYQxxlrrv4Kfmpra3t6en5/3j6e3jOTG8cdbvuAfLR3nDe8STXx/5v/ggxBCDA8Pz83NLS8vz8zMCCH846lbgaYjDv/pvxDHsRCiXq83fxz/ywm/Nmyjrq6ufD4/ODhYLBZLpdLk5OTExERvb2+jmLRn8fd/rWT+Vur4+Hh0dPTFTrN/qlAoRFHknHt9MPAvuLy8rNVq/o1tObeOjo6enp5sNpvP57PZ7PNn/Y//WsrC73ycn5+XSqV2neT3Hzl+/fo1Pj7+f882/xvMsbGxjztJv/b0FUopfawt/T7UWpvYXxcnN47XdxITMmgrpd55Jv7tuVyOOFpwenp6d3eXoi8w37y0klJeXV1xAwgWpB8/rXw/jVtiAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACS4S/s6ufP1jIO5QAAAABJRU5ErkJggg==">
+<link rel="canonical" href="https://looks.group/partners/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LOOKS Group">
+<meta property="og:title" content="LOOKS Group – The aesthetic medicine platform for South Florida">
+<meta property="og:description" content="LOOKS Group partners with leading aesthetic medicine practices in Miami-Dade, Broward and Palm Beach.">
+<meta property="og:url" content="https://looks.group/partners/">
+<meta property="og:image" content="https://looks.group/images/miami-hd.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0e0e0e; --muted:#6a6a6a; --line:#e4e2de; --paper:#fbfaf8; --dark:#0c0c0c; --max:1280px; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:"DM Sans",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif; color:var(--ink); background:var(--paper); -webkit-font-smoothing:antialiased; line-height:1.6; font-size:16px; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:var(--max); margin:0 auto; padding:0 48px; }
+  .serif { font-family:"Newsreader",Georgia,"Times New Roman",serif; font-weight:300; letter-spacing:-.01em; }
+
+  /* Nav */
+  .nav { position:absolute; top:0; left:0; right:0; z-index:10; color:#fff; border-bottom:1px solid rgba(255,255,255,.18); }
+  .nav .wrap { display:flex; align-items:center; justify-content:space-between; height:88px; }
+  .brand { display:flex; align-items:baseline; gap:14px; }
+  .brand b { font-weight:400; font-size:22px; letter-spacing:.42em; }
+  .brand span { font-size:11px; letter-spacing:.34em; opacity:.75; }
+  .nav nav { display:flex; align-items:center; gap:36px; font-size:14px; }
+  .nav nav a { opacity:.82; }
+  .nav nav a:hover { opacity:1; }
+  .nav .btn-line { opacity:1; border:1px solid rgba(255,255,255,.7); padding:10px 20px; }
+
+  /* Hero */
+  .hero { position:relative; min-height:100vh; display:flex; flex-direction:column; justify-content:flex-end; color:#fff; overflow:hidden; background:#111; padding-top:140px; }
+  .hero__bg { position:absolute; inset:0; background:url("/images/miami-hd.jpg") center 60%/cover no-repeat; filter:grayscale(1) contrast(1.05) brightness(.8); transform:scale(1.02); }
+  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.2) 35%,rgba(0,0,0,.78) 100%); }
+  .hero .wrap { position:relative; z-index:2; width:100%; }
+  .kicker { font-size:12px; letter-spacing:.3em; text-transform:uppercase; opacity:.8; margin-bottom:28px; }
+  .hero h1 { font-size:clamp(44px,6vw,92px); line-height:1.02; max-width:15ch; }
+  .hero p.sub { font-size:19px; font-weight:300; max-width:560px; margin-top:28px; opacity:.88; }
+  .hero__ctas { display:flex; gap:14px; margin-top:40px; flex-wrap:wrap; }
+  .btn { display:inline-flex; align-items:center; gap:12px; font-size:15px; font-weight:500; padding:16px 28px; border:1px solid currentColor; transition:background .2s,color .2s; }
+  .btn svg { width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:1.6; }
+  .btn--solid { background:#fff; color:#111; border-color:#fff; }
+  .btn--solid:hover { background:transparent; color:#fff; }
+  .btn--ghost:hover { background:#fff; color:#111; }
+  .btn--dark { background:#111; color:#fff; border-color:#111; }
+  .btn--dark:hover { background:transparent; color:#111; }
+  .facts { display:grid; grid-template-columns:repeat(3,1fr); margin-top:88px; border-top:1px solid rgba(255,255,255,.22); }
+  .facts div { padding:28px 0 40px; }
+  .facts div + div { padding-left:32px; border-left:1px solid rgba(255,255,255,.22); }
+  .facts small { display:block; font-size:12px; letter-spacing:.24em; text-transform:uppercase; opacity:.6; margin-bottom:8px; }
+  .facts span { font-size:17px; }
+
+  /* Sections */
+  section { padding:140px 0; border-bottom:1px solid var(--line); }
+  .grid2 { display:grid; grid-template-columns:320px 1fr; gap:80px; }
+  .label { font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--muted); padding-top:12px; }
+  .statement { font-size:clamp(30px,3.4vw,48px); line-height:1.18; }
+  .statement em { font-style:italic; }
+  h2 { font-size:clamp(34px,3.8vw,56px); line-height:1.08; max-width:18ch; }
+  .intro { font-size:18px; color:#444; font-weight:300; max-width:62ch; margin-top:24px; }
+
+  .audiences { display:grid; grid-template-columns:repeat(3,1fr); margin-top:72px; border-top:1px solid var(--ink); }
+  .audiences article { padding:36px 40px 8px 0; }
+  .audiences article + article { padding-left:40px; border-left:1px solid var(--line); }
+  .audiences small { font-size:12px; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); }
+  .audiences h3 { font-family:"Newsreader",Georgia,serif; font-weight:300; font-size:30px; margin:16px 0 14px; }
+  .audiences p { color:#444; font-weight:300; }
+  .more { display:inline-flex; align-items:center; gap:10px; margin-top:24px; font-size:14px; font-weight:500; border-bottom:1px solid var(--ink); padding-bottom:4px; }
+
+  .platform { display:grid; grid-template-columns:1fr 1fr; margin-top:72px; border:1px solid var(--line); background:#fff; }
+  .platform > div { padding:44px 48px; }
+  .platform > div + div { border-left:1px solid var(--line); background:var(--paper); }
+  .platform h3 { font-size:13px; letter-spacing:.24em; text-transform:uppercase; font-weight:500; margin-bottom:26px; }
+  .platform ul { list-style:none; }
+  .platform li { display:flex; justify-content:space-between; padding:15px 0; border-top:1px solid var(--line); font-size:17px; }
+  .platform li span { color:var(--muted); font-size:14px; }
+
+  table { width:100%; border-collapse:collapse; margin-top:72px; font-size:16px; }
+  th, td { text-align:left; padding:22px 24px 22px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+  thead th { font-family:"Newsreader",Georgia,serif; font-weight:300; font-size:26px; border-bottom:1px solid var(--ink); padding-bottom:20px; }
+  tbody th { font-weight:400; color:var(--muted); width:22%; font-size:14px; letter-spacing:.06em; text-transform:uppercase; padding-top:25px; }
+  td { color:#222; font-weight:300; }
+
+  .criteria { list-style:none; border-top:1px solid var(--ink); }
+  .criteria li { display:grid; grid-template-columns:220px 1fr; padding:22px 0; border-bottom:1px solid var(--line); font-size:18px; }
+  .criteria li span:first-child { color:var(--muted); font-size:14px; letter-spacing:.06em; text-transform:uppercase; padding-top:3px; }
+
+  .steps { display:grid; grid-template-columns:repeat(4,1fr); margin-top:72px; }
+  .steps div { border-top:1px solid var(--ink); padding:28px 32px 0 0; }
+  .steps i { font-style:normal; font-family:"Newsreader",Georgia,serif; font-size:40px; font-weight:300; display:block; margin-bottom:18px; }
+  .steps h3 { font-weight:500; font-size:18px; margin-bottom:8px; }
+  .steps p { color:#555; font-weight:300; font-size:15px; }
+
+  .leader { display:grid; grid-template-columns:320px 1fr; gap:80px; }
+  .leader__card { border-top:1px solid var(--ink); padding-top:28px; }
+  .leader__name { font-family:"Newsreader",Georgia,serif; font-weight:300; font-size:34px; }
+  .leader__role { color:var(--muted); margin-top:4px; }
+  .leader p { font-size:19px; font-weight:300; color:#333; max-width:60ch; }
+  .leader p + p { margin-top:18px; }
+
+  /* Contact */
+  .contact { background:var(--dark); color:#fff; border:0; }
+  .contact .label { color:rgba(255,255,255,.5); }
+  .contact h2 { max-width:14ch; }
+  .contact .intro { color:rgba(255,255,255,.7); }
+  .contact__grid { display:grid; grid-template-columns:1.2fr 1fr; gap:80px; align-items:end; }
+  .details { border-top:1px solid rgba(255,255,255,.25); }
+  .details div { display:grid; grid-template-columns:140px 1fr; padding:20px 0; border-bottom:1px solid rgba(255,255,255,.14); font-size:17px; }
+  .details small { font-size:12px; letter-spacing:.24em; text-transform:uppercase; color:rgba(255,255,255,.5); padding-top:4px; }
+  .contact .btn { margin-top:36px; }
+
+  footer { background:var(--dark); color:rgba(255,255,255,.6); font-size:14px; }
+  .ft { display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:48px; padding:72px 0 56px; border-top:1px solid rgba(255,255,255,.14); }
+  .ft .brand { color:#fff; }
+  .ft p.tag { margin-top:18px; max-width:32ch; line-height:1.6; }
+  .ft h4 { font-weight:500; color:#fff; font-size:12px; letter-spacing:.24em; text-transform:uppercase; margin-bottom:18px; }
+  .ft a, .ft span { display:block; margin-bottom:10px; }
+  .ft a:hover { color:#fff; }
+  .legal { display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; padding:26px 0 40px; border-top:1px solid rgba(255,255,255,.14); font-size:13px; color:rgba(255,255,255,.45); }
+  .legal nav a { margin-left:24px; }
+  .disclaimer { padding-bottom:48px; font-size:12px; color:rgba(255,255,255,.35); max-width:90ch; line-height:1.6; }
+
+  @media (max-width:1024px) {
+    .wrap { padding:0 32px; }
+    .nav nav a:not(.btn-line) { display:none; }
+    .grid2, .leader, .contact__grid { grid-template-columns:1fr; gap:32px; }
+    .audiences, .steps { grid-template-columns:1fr 1fr; }
+    .audiences article + article { padding-left:0; border-left:0; }
+    .audiences article { border-bottom:1px solid var(--line); padding-bottom:32px; }
+    .platform { grid-template-columns:1fr; }
+    .platform > div + div { border-left:0; border-top:1px solid var(--line); }
+    .ft { grid-template-columns:1fr 1fr; }
+    table { font-size:15px; }
+  }
+  @media (max-width:640px) {
+    .wrap { padding:0 22px; }
+    section { padding:96px 0; }
+    .facts { grid-template-columns:1fr; margin-top:56px; }
+    .facts div + div { padding-left:0; border-left:0; border-top:1px solid rgba(255,255,255,.22); }
+    .facts div { padding:18px 0; }
+    .audiences, .steps { grid-template-columns:1fr; }
+    .steps div { padding-bottom:32px; }
+    .criteria li { grid-template-columns:1fr; gap:4px; }
+    .platform > div { padding:32px 24px; }
+    .table-wrap { overflow-x:auto; }
+    table { min-width:640px; }
+    .ft { grid-template-columns:1fr; }
+    .legal nav a { margin:0 20px 0 0; }
+  }
+  /* market numbers */
+  .nums { display:grid; grid-template-columns:repeat(4,1fr); margin-top:56px; border-top:1px solid var(--ink); }
+  .nums div { padding:32px 28px 8px 0; }
+  .nums div + div { padding-left:28px; border-left:1px solid var(--line); }
+  .nums b { display:block; font-family:"Newsreader",Georgia,serif; font-weight:300; font-size:clamp(40px,4.4vw,64px); line-height:1; letter-spacing:-.02em; }
+  .nums span { display:block; margin-top:14px; color:#444; font-size:15px; max-width:24ch; }
+  .src { margin-top:36px; font-size:12.5px; color:var(--muted); }
+  /* commitments */
+  .commit { display:grid; grid-template-columns:repeat(4,1fr); margin-top:72px; border-top:1px solid var(--line); }
+  .commit div { padding:28px 24px 0 0; }
+  .commit div + div { padding-left:24px; border-left:1px solid var(--line); }
+  .commit h3 { font-size:17px; font-weight:500; }
+  .commit p { margin-top:8px; color:#555; font-size:15px; }
+  /* founder */
+  .fdr { display:grid; grid-template-columns:420px 1fr; gap:80px; align-items:center; }
+  .fdr__img { aspect-ratio:4/5; overflow:hidden; background:#eee; }
+  .fdr__img img { width:100%; height:100%; object-fit:cover; display:block; }
+  .fdr__name { font-family:"Newsreader",Georgia,serif; font-weight:300; font-size:clamp(36px,3.6vw,52px); line-height:1.05; margin-top:18px; }
+  .fdr__role { color:var(--muted); margin-top:8px; }
+  .fdr p.t { font-size:19px; font-weight:300; color:#333; max-width:58ch; margin-top:26px; }
+  .fdr p.t + p.t { margin-top:16px; }
+  .fdr__links { display:flex; gap:12px; flex-wrap:wrap; margin-top:34px; }
+  .fdr__links a { display:inline-flex; align-items:center; gap:10px; padding:13px 20px; border:1px solid var(--ink); font-size:15px; }
+  .fdr__links a.solid { background:var(--ink); color:#fff; }
+  .fdr__links svg { width:16px; height:16px; fill:currentColor; }
+  @media (max-width:900px) {
+    .nums, .commit { grid-template-columns:1fr 1fr; }
+    .nums div:nth-child(3), .commit div:nth-child(3) { padding-left:0; border-left:0; }
+    .fdr { grid-template-columns:1fr; gap:36px; }
+    .fdr__img { max-width:420px; }
+  }
+  @media (max-width:560px) {
+    .nums, .commit { grid-template-columns:1fr; }
+    .nums div + div, .commit div + div { padding-left:0; border-left:0; border-top:1px solid var(--line); }
+    .nums div { padding:24px 0 16px; } .commit div { padding:22px 0 0; }
+  }
+  /* contact bar bottom right (same as LOOKS site) */
+  .cbar { position:fixed; z-index:45; right:16px; bottom:max(16px, env(safe-area-inset-bottom)); display:flex; align-items:center; gap:6px; padding:6px; border-radius:999px; background:rgba(255,255,255,.94); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px); border:1px solid rgba(0,0,0,.08); box-shadow:0 10px 30px rgba(0,0,0,.14); font-family:"DM Sans",system-ui,sans-serif; }
+  .cbar__wa { display:block; width:44px; height:44px; border-radius:50%; overflow:hidden; flex:none; transition:transform .25s ease; }
+  .cbar__wa img { width:100%; height:100%; object-fit:cover; display:block; }
+  .cbar__wa:hover { transform:scale(1.06); }
+  .cbar__tel { display:flex; align-items:center; gap:8px; height:44px; padding:0 16px 0 14px; border-radius:999px; background:#000; color:#fff; font-size:14px; font-weight:500; white-space:nowrap; text-decoration:none; transition:transform .25s ease; }
+  .cbar__tel svg { width:17px; height:17px; fill:none; stroke:#fff; stroke-width:1.7; stroke-linejoin:round; }
+  .cbar__tel:hover { transform:translateY(-1px); }
+  @media (max-width:380px) { .cbar__tel span { font-size:13px; } .cbar__tel { padding:0 12px; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#" class="brand" aria-label="LOOKS Group"><b>LOOKS</b><span>GROUP</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#partnership">Partnership</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#contact" class="btn-line">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kicker">Aesthetic Medicine Platform · Miami, Florida</p>
+    <h1 class="serif">Building South Florida’s leading aesthetic medicine platform.</h1>
+    <p class="sub">LOOKS Group partners with established, physician-led aesthetic practices, providing the capital, brand and operating infrastructure to scale, while preserving clinical independence and the patient relationships their owners have built.</p>
+    <div class="hero__ctas">
+      <a href="#owners" class="btn btn--solid">Partnership inquiries <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#leadership" class="btn btn--ghost">Leadership</a>
+    </div>
+    <div class="facts">
+      <div><small>Headquarters</small><span>Miami, Florida</span></div>
+      <div><small>Clinical focus</small><span>Injectables · Full Face Sculpting</span></div>
+      <div><small>Region</small><span>Miami-Dade · Broward · Palm Beach</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap grid2">
+    <p class="label">About</p>
+    <p class="statement serif">Aesthetic medicine remains one of the most fragmented segments of US healthcare. Most practices are owner-operated, with growth constrained by administration, marketing and access to capital. LOOKS Group is building a regional platform of <em>leading practices</em>, unified by one brand, one operating model and one clinical standard.</p>
+  </div>
+</section>
+
+
+
+<section id="owners">
+  <div class="wrap">
+    <p class="label">Stakeholders</p>
+    <h2 class="serif" style="margin-top:18px">Aligned with owners, clinicians and capital partners.</h2>
+    <div class="audiences">
+      <article>
+        <small>01 · Practice owners</small>
+        <h3>Liquidity with continuity.</h3>
+        <p>Flexible structures, from a full acquisition to a majority recapitalization with retained equity, designed to protect the team, patient base and reputation behind the practice.</p>
+        <a href="#partnership" class="more">Partnership models →</a>
+      </article>
+      <article>
+        <small>02 · Clinicians</small>
+        <h3>Clinical autonomy, institutional support.</h3>
+        <p>Medical directors and injectors retain full authority over patient care, supported by centralized marketing, scheduling, administration and reporting.</p>
+        <a href="#contact" class="more">Contact →</a>
+      </article>
+      <article>
+        <small>03 · Capital partners</small>
+        <h3>A disciplined regional strategy.</h3>
+        <p>A single-market focus, a defined clinical specialty and strict acquisition criteria centered on established, profitable practices.</p>
+        <a href="#contact" class="more">Contact →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="partnership">
+  <div class="wrap">
+    <p class="label">Transaction structures</p>
+    <h2 class="serif" style="margin-top:18px">Structured around the owner’s objectives.</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th></th><th>Full acquisition</th><th>Majority recapitalization</th><th>Succession plan</th></tr>
+        </thead>
+        <tbody>
+          <tr><th>Ownership</th><td>100% acquired by LOOKS Group</td><td>Majority acquired; owner retains equity and participates in future value</td><td>Staged transfer of ownership over an agreed period</td></tr>
+          <tr><th>Owner role</th><td>Defined transition period</td><td>Continued clinical or operational leadership</td><td>Gradual step-back on an agreed timeline</td></tr>
+          <tr><th>Suited to</th><td>Owners seeking a full exit</td><td>Owners seeking growth capital and continued upside</td><td>Owners planning retirement</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="criteria">
+  <div class="wrap grid2">
+    <div>
+      <p class="label">Acquisition criteria</p>
+      <h2 class="serif" style="margin-top:18px; font-size:clamp(30px,3vw,44px)">Investment profile.</h2>
+    </div>
+    <ul class="criteria">
+      <li><span>Geography</span><span>Miami-Dade, Broward and Palm Beach counties</span></li>
+      <li><span>Specialty</span><span>Injectable-led aesthetic medicine</span></li>
+      <li><span>Track record</span><span>Three or more years of operating history and an established patient reputation</span></li>
+      <li><span>Team</span><span>Experienced injector team and an engaged medical director</span></li>
+      <li><span>Size</span><span>Typically $1M–$3M in annual revenue with consistent profitability</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <p class="label">Process</p>
+    <h2 class="serif" style="margin-top:18px">A confidential, structured process.</h2>
+    <div class="steps">
+      <div><i>01</i><h3>Introduction</h3><p>Initial confidential discussion of the practice and the owner’s objectives.</p></div>
+      <div><i>02</i><h3>Diligence</h3><p>Financial and operational review under a mutual NDA.</p></div>
+      <div><i>03</i><h3>Proposal</h3><p>Indicative terms and a structure tailored to the owner’s goals.</p></div>
+      <div><i>04</i><h3>Integration</h3><p>A defined transition plan for staff, patients and systems.</p></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="commit">
+      <div><h3>Strict confidentiality</h3><p>Staff, patients and third parties are never approached without the owner’s consent.</p></div>
+      <div><h3>NDA prior to disclosure</h3><p>A non-disclosure agreement is executed before any information is exchanged.</p></div>
+      <div><h3>Senior-level engagement</h3><p>Every process is led directly by the Chief Executive Officer.</p></div>
+      <div><h3>Advisor-friendly</h3><p>We work alongside licensed business brokers and M&amp;A advisors and respect established processes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="leadership">
+  <div class="wrap fdr">
+    <div class="fdr__img"><img src="/images/founder.jpg" alt="Ahmet Pehlivan, Chief Executive Officer of LOOKS Group"></div>
+    <div>
+      <p class="label">Leadership</p>
+      <div class="fdr__name">Ahmet Pehlivan</div>
+      <div class="fdr__role">Chief Executive Officer · Miami · Frankfurt</div>
+      <p class="t">Ahmet Pehlivan leads LOOKS Group’s strategy, partnerships and transactions. The company was established on the conviction that the strongest aesthetic practices are best served by a partner that builds on their foundation rather than replacing it, under one brand and one standard of care.</p>
+      <p class="t">He oversees every engagement with practice owners, advisors and capital partners personally, from the first conversation through closing.</p>
+      <div class="fdr__links">
+        <a class="solid" href="#contact">Contact</a>
+        <a href="https://www.linkedin.com/in/pehlivan-ahmet" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="contact" id="contact">
+  <div class="wrap contact__grid">
+    <div>
+      <p class="label">Contact</p>
+      <h2 class="serif" style="margin-top:18px">Confidential inquiries.</h2>
+      <p class="intro">Practice owners, business brokers and capital partners are welcome to contact us directly. All inquiries are handled in strict confidence; a non-disclosure agreement is available prior to any exchange of information.</p>
+    </div>
+    <div>
+      <div class="details">
+        <div><small>Phone / WhatsApp</small><a href="tel:+17869634428">+1 786 963 4428</a></div>
+        <div><small>Email</small><a href="mailto:contact@looks.group">contact@looks.group</a></div>
+        <div><small>Contact</small><span>Ahmet Pehlivan, Chief Executive Officer</span></div>
+        <div><small>Location</small><span>Miami, Florida</span></div>
+      </div>
+      <a href="mailto:contact@looks.group?subject=Confidential%20inquiry%20%E2%80%93%20LOOKS%20Group" class="btn btn--solid">Send an inquiry <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div>
+        <a href="#" class="brand"><b>LOOKS</b><span>GROUP</span></a>
+        <p class="tag">The aesthetic medicine platform for South Florida.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#about">About</a><a href="#leadership">Leadership</a>
+      </div>
+      <div>
+        <h4>Partnership</h4>
+        <a href="#partnership">Structures</a><a href="#criteria">Criteria</a><a href="#process">Process</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="tel:+17869634428">+1 786 963 4428</a><a href="https://wa.me/17869634428" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:contact@looks.group">contact@looks.group</a><span>Miami, Florida</span>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 LOOKS Group. All rights reserved.</span>
+      <nav><a href="/privacy.html">Privacy</a></nav>
+    </div>
+    <p class="disclaimer">This website is for informational purposes only and does not constitute an offer to buy or sell any business or security. All discussions are subject to due diligence and definitive agreements.</p>
+  </div>
+</footer>
+
+
+<div class="cbar" role="complementary" aria-label="Quick contact">
+  <a href="https://wa.me/17869634428" target="_blank" rel="noopener" class="cbar__wa" aria-label="Chat on WhatsApp"><img src="data:image/png;base64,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" alt=""></a>
+  <a href="tel:+17869634428" class="cbar__tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.2l1.6 4-2 1.3a11 11 0 0 0 5 5l1.3-2 4 1.6V17a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+1 786 963 4428</span></a>
+</div>
+</body>
+</html>
