@@ -87,16 +87,6 @@
         <div class="pj__view"><div class="pj__cards" id="pjCards">
           <figure class="pj__fig">
             <div class="pj__ring"><div class="pj__frame">
-              <img src="/assets/b73311a42f.webp" width="640" height="800" decoding="async" alt="Projection: man with a neat haircut, clear skin and a short beard" draggable="false" />
-              <div class="pj__before"><img src="/assets/05a4117849.webp" width="640" height="800" decoding="async" alt="Before: the same man with loose hair, blemishes and a full beard" draggable="false" /></div>
-              <span class="pj__tag">Before</span><span class="pj__tag pj__tag--r">Projection</span>
-              <span class="pj__line" aria-hidden="true"><i></i></span>
-              <input id="pjRange8" type="range" min="0" max="100" step="0.1" value="50" aria-label="Compare before and projection, person 8" />
-            </div></div>
-            <dl class="pj__list"><div><dt>Beard</dt><dd>Short, clean jawline</dd></div><div><dt>Hair</dt><dd>Neat, darker tone</dd></div><div><dt>Skin</dt><dd>Clear, more even</dd></div></dl>
-          </figure>
-          <figure class="pj__fig">
-            <div class="pj__ring"><div class="pj__frame">
               <img src="/assets/dec8ed1984.webp" width="640" height="800" decoding="async" alt="Projection: man with longer blond hair and clearer skin" draggable="false" />
               <div class="pj__before"><img src="/assets/29645fa338.webp" width="640" height="800" decoding="async" alt="Before: the same man with a buzz cut" draggable="false" /></div>
               <span class="pj__tag">Before</span><span class="pj__tag pj__tag--r">Projection</span>
@@ -1729,7 +1719,7 @@ document.addEventListener('click', e => {
   const add = (box, src, cls) => { const m = new Image(); m.src = src; m.alt = ''; m.className = cls; box.prepend(m); };
   const pair = document.querySelector('#pjCards .pj__frame'), ba = document.getElementById('hwBa'), call = document.getElementById('hwCall'), people = document.querySelectorAll('.hero__img > img');
   if (pair) { add(ba, pair.querySelector(':scope > img').src, 'b'); add(ba, pair.querySelector('.pj__before img').src, 'a'); }
-  { const f = document.querySelectorAll('#pjCards .pj__fig')[5]; add(document.getElementById('hwPins'), f.querySelector('.pj__frame > img').src, 'big'); }
+  { const f = document.querySelectorAll('#pjCards .pj__fig')[4]; add(document.getElementById('hwPins'), f.querySelector('.pj__frame > img').src, 'big'); }
   add(call, people[4].src, 'big'); add(call.querySelector('.hw__me'), people[3].src, '');
 })();
 </script>
