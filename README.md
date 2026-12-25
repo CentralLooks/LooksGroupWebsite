@@ -1,6 +1,6 @@
 # LOOKS Group – Website
 
-Static one-page website for **looks.group**, aimed at aesthetic practice owners in South Florida.
+Static one-page website for **looksone.com**, aimed at aesthetic practice owners in South Florida.
 
 ## Structure
 - `index.html` – the whole page (HTML, CSS and JS in one file)
@@ -8,7 +8,7 @@ Static one-page website for **looks.group**, aimed at aesthetic practice owners 
 - `favicon.svg`, `robots.txt`
 
 ## Deploy
-No build step. Import this repository into Vercel or Netlify (framework: "Other", output directory: root) and add the domain `looks.group`.
+No build step. Import this repository into Vercel or Netlify (framework: "Other", output directory: root) and add the domain `looksone.com`.
 
 ## Contact addresses used on the site
 - contact@looks.group
